@@ -4,12 +4,12 @@ A one-page draft website for a motorcycle clothing drop. Static HTML, no build s
 
 ## Status
 
-Started 2026-12-26. Nothing built yet.
+Draft page built, with a looping hero video. Phone optimization waits for branding and product material.
 
 ## Stack
 
-Not decided yet.
+One `index.html` with inline CSS and JS; fonts and video in `assets/`.
 
 ## Commands
 
-None yet.
+Preview: `python -m http.server 8080 --bind 127.0.0.1`
